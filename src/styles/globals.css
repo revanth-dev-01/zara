@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(0.10 0.02 268);
+  --color-surface:    oklch(0.155 0.018 268);
+  --color-elevated:   oklch(0.19 0.018 268);
+  --color-border:     oklch(0.28 0.025 268);
+  --color-accent:     oklch(0.64 0.24 292);
+  --color-accent-alt: oklch(0.75 0.17 198);
+  --color-text:       oklch(0.93 0.008 268);
+  --color-muted:      oklch(0.52 0.015 268);
+  --font-sans:        "Inter", system-ui, sans-serif;
+  --font-display:     "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: oklch(0.10 0.02 268);
+  background-image:
+    radial-gradient(ellipse 80% 55% at 8% 0%,   oklch(0.22 0.12 292 / 0.28) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 40% at 92% 100%, oklch(0.20 0.10 198 / 0.18) 0%, transparent 60%);
+  background-attachment: fixed;
+  color: oklch(0.93 0.008 268);
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: oklch(0.30 0.02 268); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: oklch(0.38 0.04 292); }
